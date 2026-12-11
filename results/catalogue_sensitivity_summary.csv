@@ -1,0 +1,10 @@
+panel,stratum,pairs,changed_modules,optimal_probes,mean_changes,mean_optimal,first_change_at_least_73
+original_29,all,406,4012,2098,9.881773,5.167488,326
+original_29,same_first_10,326,2306,1233,7.07362,3.782209,326
+original_29,different_first_10,80,1706,865,21.325,10.8125,0
+expanded_50,all,1225,16190,8409,13.216327,6.86449,574
+expanded_50,same_first_10,574,4034,2143,7.027875,3.733449,574
+expanded_50,different_first_10,651,12156,6266,18.672811,9.625192,0
+added_pairs,all,819,12178,6311,14.869353,7.705739,248
+added_pairs,same_first_10,248,1728,910,6.967742,3.669355,248
+added_pairs,different_first_10,571,10450,5401,18.301226,9.458844,0

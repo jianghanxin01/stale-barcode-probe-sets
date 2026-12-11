@@ -1,0 +1,13 @@
+group,strips,width,q,pairs,feasible,mean,within_eight
+catalog,1,6,2,406,395,4.709,347
+format,1,6,2,14,12,6.5,11
+catalog,1,6,4,406,280,10.775,152
+format,1,6,4,14,10,14.7,2
+catalog,2,3,2,406,331,6.036,262
+format,2,3,2,14,10,8.9,2
+catalog,2,3,4,406,24,8.25,22
+format,2,3,4,14,0,,0
+catalog,6,1,2,406,238,13.059,100
+format,6,1,2,14,10,17.8,1
+catalog,6,1,4,406,0,,0
+format,6,1,4,14,0,,0

@@ -1,0 +1,12 @@
+{
+  "records": {
+    "vacuous": 624,
+    "feasible": 2798,
+    "infeasible": 778
+  },
+  "ternary_cost_checks": 49206,
+  "full_channel_checks": 8192,
+  "two_strip_channel_checks": 8192,
+  "unchanged_probe_channel_checks": 49152,
+  "small_rollback_checks": 6395
+}

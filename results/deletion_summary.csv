@@ -1,0 +1,6 @@
+method,pairs,total_probes,total_excess,suboptimal_pairs,max_excess,median_seconds,certifies_minimum
+all_changed,406,4012,1914,377,14,0.000691484,0
+forward,406,2370,272,165,4,0.048766504,0
+forward_reverse,406,2253,155,103,4,0.10262283,0
+plus16,406,2117,19,15,2,1.12755542,0
+exact,406,2098,0,0,0,0.060934714,1

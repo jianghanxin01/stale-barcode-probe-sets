@@ -1,0 +1,4 @@
+stratum,pairs,feasible,total_changes,total_probes,mean_probes
+all,1081,1081,12540,6375,5.897317
+same_prefix10,22,22,164,85,3.863636
+different_prefix10,1059,1059,12376,6290,5.939566
