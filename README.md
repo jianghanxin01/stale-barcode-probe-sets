@@ -1,6 +1,6 @@
 # Minimum Optical Probe Sets for Detecting Stale Barcode Bands on Electronic Shelf Labels
 
-**Hanxin Jiang and Zehui Shao** · Supplementary Material S1 · 10 December 2026
+Supplementary Material S1 · 10 December 2026
 
 When an electronic shelf label changes from one barcode to another, a contiguous band can retain the old pattern. Given the two registered patterns, this repository computes the fewest module positions an optical reader must sample to distinguish a correct update from a qualifying stale band under specified erasure and hard-error budgets. The ISBNs come from published book catalogues. The update pairs are possible reassignments, and the faults and optical scanlines are simulated.
 
